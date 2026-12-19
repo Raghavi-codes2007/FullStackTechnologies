@@ -1,2 +1,1 @@
-# FullStackTechnologies
-This is a compilation of various lab exercises, programs, practicals, and journals that I have done during my B.E. Computer Science and Engineering course.
+A step-by-step development documenting the design, implementation, testing, and deployment of our project.
