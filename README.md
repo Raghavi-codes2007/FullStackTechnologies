@@ -14,7 +14,7 @@ It records the complete development journey through structured documentation, im
 
 ## Project Overview
 
-- **Project:** SDC Full Stack Project
+- **Project:** SDC Project
 - **Domain:** Full Stack Web Development
 - **Purpose:** Academic project development and documentation
 - **Repository Type:** Development Journal
